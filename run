@@ -1,0 +1,2 @@
+python scrape.py https://coder.com/docs -o site_docs.md --prefix /docs 
+--max-pages 300 --delay 1
